@@ -1,0 +1,9 @@
+.venv/
+models/
+media/
+out/
+linkedin/
+__pycache__/
+.DS_Store
+*.log
+.env
